@@ -1,8 +1,8 @@
 **用于存放路由配置信息**
 
-[source](/tetojs/teto.js/blob/master/src/routes/index.js)
+[routes/index.js](/tetojs/teto.js/blob/master/src/routes/index.js)
 
-```
+```js
 import user from './user'
 import weibo from './weibo'
 import about from './about'
@@ -26,6 +26,8 @@ export default {
 ```
 
 ***
+
+**简要说明**
 
 1. 直接采用 `path` 作为键名，子路由的 `path` 不要包含父，参见 [react-router](https://github.com/rackt/react-router/blob/master/docs/guides/basics/RouteConfiguration.md)
 1. `component` 与 `indexroute` 指向 `app` 目录下以 `.async.js(x)` 结尾的文件
