@@ -33,3 +33,16 @@ export default {
 1. `component` 与 `indexroute` 指向 `app` 目录下以 `.async.js(x)` 结尾的文件
 1. `title` 为链接文本，`icon` 为图标，后续可能会添加更多配置项，比如 classNames
 1. 子路由配置采用 `...` 运算符合入到父级
+
+***
+
+**用于生成导航信息**
+
+[utils/route.js](/tetojs/teto.js/blob/master/src/utils/route.js)
+
+**用法**
+```js
+{ route.getLinks('/', true) }
+{ route.getLinks('', false) }
+{ route.getLinks(this.props.scope + '/', false) }
+```
