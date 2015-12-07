@@ -3,6 +3,24 @@
 * 为了兼容 IE 8/9（它们不支持 CORS，所以需要本地服务器代理）
 * 为了做需要 Bearer token 能做的事（有些接口出于安全考虑，不支持通过 Mac token 方式访问）
 
+**相关配置**
+
+见于 [utils/env.js#L194](/tetojs/teto.js/blob/master/src/utils/env.js#L194)
+
+```
+/**
+ * @constant {object} 接口请求代理配置，设置为 null 不走代理
+ */
+const DISPATCHER = {
+  // 只代理白名单资源
+  // 设置为 null 则全部走代理
+  // whitelist: [UC_RES],
+  // whitelist: [MB_RES],
+  res: LOC_RES,
+  api: 'dispatcher'
+}
+```
+
 **开发调试**
 
 * dev server 提供了 dispatcher 中间件
