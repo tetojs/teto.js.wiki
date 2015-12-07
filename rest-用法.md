@@ -48,7 +48,8 @@ export function deleteToken (payload) {
 **已实现**
 
 1. 自动添加头信息 `Authorization`
+1. 自动添加头信息 `Dispatcher`
 
 **待实现**
 
-1. 自动添加头信息 `Dispatcher`（开发中，用于通过本地服务端代理访问跨域目标接口，主要用于 IE 8/9）
+暂无
