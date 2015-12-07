@@ -7,7 +7,7 @@
 
 见于 [utils/env.js#L194](/tetojs/teto.js/blob/master/src/utils/env.js#L194)
 
-```
+```js
 /**
  * @constant {object} 接口请求代理配置，设置为 null 不走代理
  */
