@@ -3,6 +3,11 @@
 * 为了兼容 IE 8/9（它们不支持 CORS，所以需要本地服务器代理）
 * 为了做需要 Bearer token 能做的事（有些接口出于安全考虑，不支持通过 Mac token 方式访问）
 
+**流程**
+
+1. 用户通过 REST 向**最终**目标接口发起请求；
+1. REST 查找 Dispatcher 配置，决定是直接访问，还是通过本地 Dispatcher 接口实现代理访问。
+
 **相关配置**
 
 见于 [utils/env.js#L194](/tetojs/teto.js/blob/master/src/utils/env.js#L194)
